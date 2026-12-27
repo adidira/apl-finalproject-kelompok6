@@ -1,7 +1,5 @@
 # Daftar pustaka
 
-<!-- Penanggung jawab: Teguh dan Azhar. Urutan mengikuti kemunculan pertama di teks. Periksa ulang nomor setelah semua bab selesai, lalu hapus komentar ini. -->
-
 [1] Universitas Muslim Indonesia, "SIAKAD UMI: Simak, Nilai KHS." [Online]. Available: https://siakad.umi.ac.id. Accessed: Dec. 1, 2026.
 
 [2] H. Cervantes and R. Kazman, *Designing Software Architectures: A Practical Approach*. Boston, MA, USA: Addison-Wesley, 2016.

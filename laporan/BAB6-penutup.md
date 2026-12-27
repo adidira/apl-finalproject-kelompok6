@@ -1,14 +1,12 @@
 # 6.1 Kesimpulan dan rekomendasi
 
-<!-- Penanggung jawab: Teguh. Hapus komentar ini sebelum dikumpulkan. -->
-
 ## Kesimpulan
 
 1. **Masalah utama.** Masalah utama layanan nilai SIAKAD UMI adalah layanan yang lambat atau error saat nilai baru terbit. Masalah ini dialami 4 dari 5 mahasiswa responden. Selain itu, alur sanggahan dan koreksi nilai masih berjalan di luar sistem.
 2. **Gaya arsitektur.** Dengan tiga iterasi ADD 3.0, layanan dirancang ulang sebagai monolit modular berlapis di dalam platform Gamelan ERP (ADR-003). Gaya ini dipilih karena kendala platform tunggal dan tim IT kecil lebih menentukan daripada kebutuhan rilis per layanan. Karena itu, microservices dari rancangan UTS tidak dipakai.
 3. **Alur nilai.** Alur nilai dikendalikan oleh pola State dengan lima status: Draf, Diajukan, Disahkan, Terbit, dan DalamKoreksi. Nilai hanya terbit setelah disahkan. Koreksi setelah periode ditutup memerlukan berita acara. Setiap perubahan tercatat di log audit.
 4. **Kinerja.** Kinerja saat nilai terbit dijawab oleh jalur baca terpisah dengan cache KHS dan dua server aplikasi di cloud privat kampus. Kebenaran nilai tetap dijaga karena cache dihapus setiap kali nilai terbit atau dikoreksi.
-5. **Keterlacakan.** Semua driver terlacak ke keputusan, ADR, dan diagram (BAB 5.3).
+5. **Evaluasi.** Semua driver terlacak ke keputusan dan diagram (BAB 5.3). Prototipe logika lulus untuk QA-01, QA-02, QA-04, dan QA-06. Target kinerja (QA-03) dan ketersediaan (QA-05) **belum diuji**.
 
 ## Rekomendasi
 

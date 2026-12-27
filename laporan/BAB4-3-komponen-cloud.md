@@ -1,10 +1,8 @@
 # 4.3 Komponen dan cloud
 
-<!-- Penanggung jawab: Teguh. Hapus komentar ini sebelum dikumpulkan. -->
+Tabel 4.3 memetakan setiap komponen ke antarmuka yang disediakan, antarmuka yang dibutuhkan, dan node tempatnya berjalan. Nama komponen dan antarmuka sama dengan component diagram (Gambar 4.5) dan deployment diagram (Gambar 4.10).
 
-Tabel 4.2 memetakan setiap komponen ke antarmuka yang disediakan, antarmuka yang dibutuhkan, dan node tempatnya berjalan. Nama komponen dan antarmuka sama dengan component diagram (Gambar 4.5) dan deployment diagram (Gambar 4.8).
-
-**Tabel 4.2 Komponen, antarmuka, dan node**
+**Tabel 4.3 Komponen, antarmuka, dan node**
 
 | Komponen | Disediakan | Dibutuhkan | Node / model layanan |
 |---|---|---|---|
@@ -23,7 +21,7 @@ Tabel 4.2 memetakan setiap komponen ke antarmuka yang disediakan, antarmuka yang
 
 Kedua server aplikasi menjalankan salinan yang sama dari seluruh modul (ADR-003). Load balancer membagi permintaan dan berhenti mengirim ke server yang gagal health check.
 
-**Tabel 4.3 Pemetaan cloud**
+**Tabel 4.4 Pemetaan cloud**
 
 | Aspek | Isian |
 |---|---|

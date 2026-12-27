@@ -1,7 +1,5 @@
 # 2.1 Kebutuhan fungsional utama
 
-<!-- Penanggung jawab: Teguh. Hapus komentar ini sebelum dikumpulkan. -->
-
 Kebutuhan fungsional ditulis sebagai use case. UC-01 sampai UC-06 adalah use case utama yang menjadi driver Iterasi 1. UC-07 sampai UC-09 adalah use case pendukung yang dipanggil lewat relasi «include» atau «extend» [5].
 
 **Tabel 2.1 Use case layanan nilai**
@@ -18,6 +16,4 @@ Kebutuhan fungsional ditulis sebagai use case. UC-01 sampai UC-06 adalah use cas
 | UC-08 | Catat log audit | Sistem mencatat pelaku, waktu, nilai lama, dan nilai baru untuk setiap perubahan. Use case ini di-include oleh UC-01 dan UC-02. | Jejak perubahan wajib lengkap (QA-02, ADR-001). |
 | UC-09 | Koreksi lewat berita acara perbaikan nilai | Bila periode input sudah ditutup, koreksi dari sanggahan memerlukan berita acara dari dosen, persetujuan program studi, dan verifikasi BAA. Use case ini memperluas («extend») UC-05. | Persetujuan berjenjang harus tercatat dan terhubung dengan nilai (CON-04, QA-02). |
 
-![Gambar 2.1 Diagram use case layanan nilai](../diagram/gambar/04-usecase.png)
-
-**Gambar 2.1 Diagram use case layanan nilai.** Driver: UC-01 sampai UC-09. Login tidak dimodelkan sebagai use case karena disediakan platform (CON-02). Relasi «include» berarah dari use case dasar ke use case yang disertakan. Relasi «extend» berarah dari UC-09 ke UC-05 pada titik perluasan "periode input ditutup".
+Diagram use case ada pada Gambar 4.3 (BAB 4.1.4).

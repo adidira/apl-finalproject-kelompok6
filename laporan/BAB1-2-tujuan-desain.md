@@ -1,7 +1,5 @@
 # 1.2 Tujuan desain dan jenis proyek
 
-<!-- Penanggung jawab: Teguh. Hapus komentar ini sebelum dikumpulkan. -->
-
 Tujuan desain mengikuti langkah persiapan ADD 3.0 [2]. Tujuan ini menentukan seberapa dalam rancangan dibuat dan kapan rancangan dianggap cukup.
 
 **Tabel 1.2 Tujuan desain dan jenis proyek**

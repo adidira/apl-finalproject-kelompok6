@@ -1,7 +1,5 @@
 # 1.1 Latar belakang dan masalah utama
 
-<!-- Penanggung jawab: Teguh. Hapus komentar ini sebelum dikumpulkan. -->
-
 Layanan nilai SIAKAD UMI mengubah nilai yang diberikan dosen menjadi Kartu Hasil Studi (KHS) dan transkrip yang sah bagi mahasiswa. Layanan ini berada pada subsistem Academic Management (kelompok II-3) dan berjalan sebagai modul aplikasi web pada platform "Gamelan ERP Academic Support System", sesuai yang tercantum di kaki halaman SIAKAD [1]. Laporan ini melanjutkan Tugas Kelompok 1, yang menganalisis konteks, stakeholder, dan atribut kualitas layanan yang sama. Rancangan UTS untuk layanan KRS dalam subsistem yang sama dipakai sebagai pembanding gaya arsitektur pada Iterasi 1.
 
 **Pengguna dan proses saat ini.** Ada empat kelompok pengguna yang terlibat dalam proses nilai.
