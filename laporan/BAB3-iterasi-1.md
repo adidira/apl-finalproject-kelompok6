@@ -1,7 +1,5 @@
 # 3.2 Catatan iterasi 1: Struktur keseluruhan
 
-<!-- Penanggung jawab: Teguh. Hapus komentar ini sebelum dikumpulkan. -->
-
 Tanggal: 24 Desember 2026 | Rujukan iterasi sebelumnya: tidak ada (iterasi pertama). Masukan berasal dari driver BAB 2, Tugas Kelompok 1, dan rancangan UTS layanan KRS.
 
 ## Langkah 2. Tujuan iterasi dan driver
@@ -51,7 +49,7 @@ Rasional dan asumsi: Pilihan utama mengikuti kendala, bukan selera. Platform tun
 
 ![Gambar 3.1 Sketsa iterasi 1](../diagram/sketsa-iterasi/iterasi-1.png)
 
-**Gambar 3.1 Sketsa iterasi 1: struktur keseluruhan layanan nilai.** Sketsa papan tulis ini kemudian dirapikan menjadi blueprint (Gambar 4.1).
+**Gambar 3.1 Sketsa iterasi 1: struktur keseluruhan layanan nilai.** Sketsa papan tulis ini kemudian dirapikan menjadi blueprint (Gambar 4.2).
 
 | Keputusan / lokasi | Driver | Rasional / asumsi | ID ADR |
 |---|---|---|---|
