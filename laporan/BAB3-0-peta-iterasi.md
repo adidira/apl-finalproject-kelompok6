@@ -1,13 +1,13 @@
 # 3.1 Peta iterasi
 
-Perancangan layanan nilai SIAKAD UMI menggunakan tiga iterasi *Attribute-Driven Design* (ADD). Setiap iterasi mengembangkan hasil iterasi sebelumnya dan berfokus pada driver dari bagian 2.5.
+<!-- Penanggung jawab: Teguh dan Azhar. Hapus komentar ini sebelum dikumpulkan. -->
+
+Desain dibuat dalam tiga iterasi ADD 3.0 [2]. Iterasi pertama membentuk struktur keseluruhan. Dua iterasi berikutnya menyempurnakan elemen yang paling berisiko menurut utility tree (BAB 2.2).
+
+**Tabel 3.1 Peta iterasi**
 
 | Iterasi | Tujuan | Driver | Elemen | Materi / keluaran |
 |---|---|---|---|---|
-| 1 | Menetapkan struktur layanan nilai dan alur mahasiswa dari pemilihan periode hingga pembacaan KHS. | FR-KHS, CON-01, CON-02 | Modul SIMAK, antarmuka KHS, layanan nilai, dan sumber status publikasi per periode. | Diagram konteks, diagram *use case*, rancangan awal komponen, dan aturan penentuan status publikasi KHS. |
-| 2 | Menjaga kesesuaian nilai antarlaporan, memperjelas status KHS, dan mempertahankan kecepatan serta ketersediaan saat akses serentak. | QA-01, QA-02, QA-03, QA-04, CRN-01 | Halaman KHS dan Nilai Lengkap, layanan publikasi, sumber data nilai, serta *cache* laporan yang diusulkan. | Diagram urutan pemuatan dan pembaruan nilai, rancangan pesan status KHS, ADR penggunaan *cache*, serta rencana uji konsistensi, kegunaan, kinerja, dan ketersediaan. |
-| 3 | Membatasi akses sesuai kewenangan dan memastikan setiap koreksi nilai dapat ditelusuri. | QA-05, QA-06, CRN-02 | Pemeriksaan hak akses dan kepemilikan laporan, layanan koreksi nilai, serta log audit. | Matriks hak akses, diagram urutan koreksi nilai, ADR pencatatan audit, serta skenario uji akses dan ketertelusuran. |
-
-Pada akhir setiap iterasi, tim meninjau keluaran desain, memperbarui status driver di bagian 2.5, dan mencatat bukti keputusan pada matriks pelacakan. Setiap *Architecture Decision Record* (ADR) menjelaskan pilihan yang dipertimbangkan, alasan keputusan, dan konsekuensinya.
-
-**Catatan perencanaan.** FR-KHS merupakan ID sementara sampai diselaraskan dengan bagian 2.1. Peta ini merupakan usulan pembagian pekerjaan. Rincian iterasi 2 dan 3 perlu mengikuti struktur komponen dan aturan publikasi yang disepakati pada iterasi 1.
+| 1 | Membentuk struktur keseluruhan: gaya arsitektur, pembagian lapisan dan modul, serta hubungan dengan platform | UC-01 sampai UC-06, CON-01, CON-02, CON-05, CRN-03 | Layanan nilai sebagai satu sistem | Monolit modular berlapis dengan empat modul layanan dan dua komponen lintas modul; sketsa iterasi 1; ADR-003; blueprint (Gambar 4.1) |
+| 2 | Membuat alur nilai aman, sah, dan tercatat, termasuk sanggahan dan koreksi | QA-01, QA-02, QA-04, QA-06, CON-03, CON-04, UC-05, UC-09 | LayananPenilaian, LayananSanggahan, KalkulatorNilai, PenjagaAkses, PencatatAudit | Pola State pada LembarNilai, pola Strategy pada KalkulatorNilai; state machine, activity, dan class diagram; ADR-001 |
+| 3 | Menjaga KHS tetap cepat dan tersedia saat nilai terbit | QA-03, QA-05, CRN-01, CRN-04 | LayananKHS, CacheKHS, PenerbitEventNilai, penempatan pada node | Pola Cache-Aside pada jalur baca, pola Observer untuk pembaruan cache dan notifikasi, dua server aplikasi di belakang load balancer; sequence dan deployment diagram; ADR-002 |
