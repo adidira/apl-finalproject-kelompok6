@@ -19,21 +19,21 @@ Status: **Selesai** (ada bukti), **Tunda** (belum tuntas), **Gagal** (tidak terc
 | T09 | Iterasi ADD 3 | A1 | Selesai | BAB 3.2, Gambar 3.3 | - |
 | T10 | Diagram konteks | A1 | Selesai | Gambar 4.1; [b692ac8](https://github.com/adidira/apl-finalproject-kelompok6/commit/b692ac8) | - |
 | T11 | Use case diagram | A1 | Selesai | Gambar 4.3; [8324720](https://github.com/adidira/apl-finalproject-kelompok6/commit/8324720) | - |
-| T12 | Class diagram | A1 | Selesai | Gambar 4.4 | - |
+| T12 | Class diagram | A2, A1 | Selesai | Gambar 4.4 | PIC A2, draf A1 |
 | T13 | Sequence diagram | A1 | Selesai | Gambar 4.7; [ce03372](https://github.com/adidira/apl-finalproject-kelompok6/commit/ce03372) | - |
 | T14 | Activity diagram | A1 | Selesai | Gambar 4.8; [33481ab](https://github.com/adidira/apl-finalproject-kelompok6/commit/33481ab) | - |
 | T15 | State machine diagram | A1 | Selesai | Gambar 4.9; [ddf6a50](https://github.com/adidira/apl-finalproject-kelompok6/commit/ddf6a50) | - |
-| T16 | Component diagram | A1 | Selesai | Gambar 4.5 | - |
-| T17 | Package diagram | A1 | Selesai | Gambar 4.6 | - |
-| T18 | Deployment diagram | A1 | Selesai | Gambar 4.10 | - |
+| T16 | Component diagram | A2, A1 | Selesai | Gambar 4.5 | PIC A2, draf A1 |
+| T17 | Package diagram | A2, A1 | Selesai | Gambar 4.6 | PIC A2, draf A1 |
+| T18 | Deployment diagram | A2, A1 | Selesai | Gambar 4.10 | PIC A2, draf A1 |
 | T19 | Blueprint arsitektur | A1 | Selesai | Gambar 4.2; [dfcd2ff](https://github.com/adidira/apl-finalproject-kelompok6/commit/dfcd2ff) | - |
-| T20 | Gaya arsitektur terpilih | A1 | Selesai | Gambar 4.11 | - |
-| T21 | Pola arsitektur terpilih | A1 | Selesai | Gambar 4.12 | - |
+| T20 | Gaya arsitektur terpilih | A2, A1 | Selesai | Gambar 4.11 | PIC A2, draf A1 |
+| T21 | Pola arsitektur terpilih | A2, A1 | Selesai | Gambar 4.12 | PIC A2, draf A1 |
 | T22 | Pola desain 1: State | A1 | Selesai | Gambar 4.13; [1c75070](https://github.com/adidira/apl-finalproject-kelompok6/commit/1c75070) | - |
-| T23 | Pola desain 2: Observer | A1 | Selesai | Gambar 4.14 | - |
-| T24 | Pola desain 3: Strategy | A1 | Selesai | Gambar 4.15 | - |
+| T23 | Pola desain 2: Observer | A2, A1 | Selesai | Gambar 4.14 | PIC A2, draf A1 |
+| T24 | Pola desain 3: Strategy | A2, A1 | Selesai | Gambar 4.15 | PIC A2, draf A1 |
 | T25 | 4+1 view dan pemetaan cloud | A1 | Selesai | Tabel 4.1, 4.4; [894a492](https://github.com/adidira/apl-finalproject-kelompok6/commit/894a492) | - |
-| T26 | Evaluasi ATAM; ADR log audit dan cache | A1 | Selesai | BAB 5.1, Lampiran A | ADR-001 berawal dari draf A2 (Tugas Kelompok 1) |
+| T26 | Evaluasi ATAM; ADR log audit dan cache | A1, A2 | Selesai | BAB 5.1, Lampiran A | ADR-001 draf A2, ADR-002 draf A1 |
 | T27 | Matriks pelacakan driver | A1 | Selesai | Tabel 5.5; [712c80f](https://github.com/adidira/apl-finalproject-kelompok6/commit/712c80f) | - |
 | T28 | Pengujian aktual skenario QA | A2, A1 | Tunda | Prototipe `bukti-evaluasi/` (QA-01, 02, 04, 06) | QA-03 dan QA-05 butuh lingkungan uji; uji beban dan uji server mati sebelum penerapan |
 | T29 | Repository dan bukti kontribusi | A1, A2 | Selesai | [Riwayat commit](https://github.com/adidira/apl-finalproject-kelompok6/commits/main) | - |
